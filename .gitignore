@@ -1,0 +1,9 @@
+.env
+data/careerflow.db
+data/careerflow.db-journal
+data/outbox/
+data/curriculo.html
+data/curriculo-preview.png
+data/browser-profile/
+__pycache__/
+*.py[cod]

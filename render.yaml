@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: careerflow-ai
+    runtime: python
+    buildCommand: "pip install -r requirements.txt && python -m playwright install chromium"
+    startCommand: "python pythom.py web --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    envVars:
+      - key: CAREERFLOW_DRY_RUN
+        value: "true"
+      - key: CAREERFLOW_MAIL_FROM
+        sync: false
+      - key: CAREERFLOW_SMTP_HOST
+        value: "smtp.gmail.com"
+      - key: CAREERFLOW_SMTP_PORT
+        value: "587"
+      - key: CAREERFLOW_SMTP_USER
+        sync: false
+      - key: CAREERFLOW_SMTP_PASSWORD
+        sync: false
+      - key: CAREERFLOW_MAX_PER_RUN
+        value: "10"
+      - key: CAREERFLOW_SCORE_MINIMO
+        value: "35"

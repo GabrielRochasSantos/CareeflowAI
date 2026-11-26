@@ -1,0 +1,98 @@
+{
+  "nome": "Gabriel Rocha Santos",
+  "email": "sgabrielrocha86@gmail.com",
+  "telefone": "(11) 94584-2199",
+  "cidade": "São Paulo",
+  "resumo": "Estudante de ADS na UniÍtalo e técnico pelo SENAC (600h). Experiência em infraestrutura, telecomunicações e treinamento de equipes. Desenvolve projetos acadêmicos e freelancer com Java, Spring Boot, JavaScript, HTML, CSS e SQL, com prática em interfaces, APIs e banco de dados. Busca estágio ou posição júnior em desenvolvimento de software, com foco em back-end.",
+  "objetivo": "Estágio ou posição júnior em Desenvolvimento de Software, Backend, Dados ou áreas corporativas de tecnologia.",
+  "formacao": [
+    {
+      "instituicao": "Centro Universitário Ítalo-Brasileiro (UniÍtalo)",
+      "curso": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+      "status": "Em andamento"
+    },
+    {
+      "instituicao": "SENAC",
+      "curso": "Técnico em Análise e Desenvolvimento de Sistemas",
+      "status": "600 horas"
+    }
+  ],
+  "experiencias": [
+    {
+      "empresa": "Neusoft Cloud Technology LTDA.",
+      "cargo": "Analista de Infraestrutura e Telecomunicações | Treinador de Equipe",
+      "periodo": "set. 2025 - atual",
+      "atividades": [
+        "Treinamento de aproximadamente 25 colaboradores em processos, procedimentos e rotinas operacionais",
+        "Acompanhamento do desempenho da equipe, identificação de falhas e orientação para aplicação de correções",
+        "Apoio à resolução de problemas operacionais, reduzindo o tempo de resolução de cerca de dois meses para um mês"
+      ]
+    },
+    {
+      "empresa": "Desenvolvimento Web Freelancer - Barbearia",
+      "cargo": "Projeto independente",
+      "periodo": "jul. 2026",
+      "atividades": [
+        "Landing page para apresentar serviços e informações do profissional",
+        "Botão de contato integrado ao WhatsApp",
+        "Interface com HTML5, CSS3 e JavaScript"
+      ]
+    }
+  ],
+  "projetos": [
+    {
+      "nome": "Waze Clone - Aplicação de Navegação | UniÍtalo",
+      "periodo": "out. 2026 - atual",
+      "descricao": "Aplicação de navegação com foco em acessibilidade para pessoas idosas e usuários com dificuldade em aplicativos de mapas.",
+      "tecnologias": ["Java", "Spring Boot", "Maven", "JavaScript", "HTML", "CSS", "JSON"]
+    }
+  ],
+  "competencias": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "API REST",
+    "JSON",
+    "SQL",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "Maven",
+    "Docker",
+    "VS Code",
+    "Scrum",
+    "Testes de Software",
+    "Power BI",
+    "Inteligência Artificial",
+    "Infraestrutura",
+    "Telecomunicações"
+  ],
+  "areas_interesse": [
+    "Tecnologia",
+    "Dados",
+    "Administrativo",
+    "Financeiro",
+    "RH",
+    "Marketing",
+    "Comercial",
+    "Jurídico",
+    "Comunicação",
+    "Engenharia"
+  ],
+  "modalidades": ["Presencial", "Híbrido"],
+  "cidades": [
+    "São Paulo",
+    "São Bernardo do Campo",
+    "Santo André",
+    "Barueri",
+    "Cajamar",
+    "Campinas"
+  ],
+  "previsao_formatura": null,
+  "nivel_ingles": "não informado",
+  "curriculo": "C:\\Users\\Fakyn\\Downloads\\CareerFlow AI\\data\\curriculo.pdf",
+  "max_envios_por_dia": 10
+}
